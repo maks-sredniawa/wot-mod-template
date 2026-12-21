@@ -1,5 +1,7 @@
 # World of Tanks mod template
 
+> **Moved.** The mod template now lives in [wot-mods](https://github.com/maks-sredniawa/wot-mods/tree/main/template); start a mod there with `new-mod.py`. This repository is no longer updated.
+
 A template for a MaksForge World of Tanks mod: the build, tests, CI and release setup that `wot-ping-distance` and `wot-autoloader-timer` share, around an example mod small enough to delete in a minute.
 
 The example mod writes `[maksforge.example_mod] battle loaded` to `game.log` when a battle loads, and keeps a JSON config with one `enabled` key. It builds and passes its tests as it is.
